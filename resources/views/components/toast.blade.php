@@ -1,0 +1,1 @@
+<div x-data="{show:false,message:''}" x-on:show-toast.window="message = $event.detail; show=true; setTimeout(()=> show=false, 4000)" x-show="show" x-cloak class="fixed bottom-6 right-6 bg-gray-800 text-white px-4 py-2 rounded shadow">{{ $slot ?? '' }}<span x-text="message"></span></div>
